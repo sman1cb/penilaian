@@ -1,0 +1,655 @@
+{
+  "title": "ASESMEN SUMATIF AKHIR SEMESTER",
+  "description": "MATA PELAJARAN     : BAHASA INDONESIA\nKELAS                            : XI\nTAHUN PELAJARAN   : 2026-2027\n\nTATA CARA MENGERJAKAN ASAS :\n1. Sebelum memulai penilaian marilah membaca doa menurut agama dan kepercayaan masing-masing.\n2. Ulangan dapat dikerjakan menggunakan smartphone\n3. Pastikan kalian memiliki aplikasi sekolah terbaru\n4. Lengkapi isian biodata diri seperti nama lengkap dan kelas, gunakan huruf KAPITAL. \n5. Silahkan kerjakan soal ASAS sebanyak 40 soal \n6. Link soal akan ditutup sesuai dengan waktu yang telah ditentukan.\n7. Jika sudah selesai mengerjakan, jangan lupa untuk klik tombol kirim.\n8. Selamat mengerjakan.\n\n\"Menyontek akan membawamu semakin dalam ke jurang kebodohan, jadi kalian harus malu jika mendapat nilai tinggi tapi hasil menyontek\".",
+  "formAction": "https://docs.google.com/forms/d/e/1FAIpQLSdZhyLpFBMMl6Xh8h-INdIbJWRi4ShMnMIiVSsl1Iife1zs3g/formResponse",
+  "pageHistory": "0,1",
+  "shuffleQuestions": true,
+  "entryTokenHash": "659a8bbce609523eae63c0be12398ee79dc1d45014778d3e07b29a0551899753",
+  "exitTokenHash": "79dc6ad6429735d3120b1909e0d2165825d05dcd4aa192b3ef0f080e07401603",
+  "sections": {
+    "1": {
+      "title": "SOAL SOAL",
+      "desc": "Kerjakanlah soal soal dibawah ini"
+    }
+  },
+  "identitas": [
+    {
+      "title": "Nama ",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.842079671",
+      "required": true
+    },
+    {
+      "title": "Kelas",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.2065229013",
+      "choices": [
+        "XI A",
+        "XI B",
+        "XI C",
+        "XI D",
+        "XI E",
+        "XI F",
+        "XI G",
+        "XI H",
+        "XI I",
+        "XI J",
+        "XI K"
+      ],
+      "required": true
+    },
+    {
+      "title": "NOMOR PESERTA",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.1103321823",
+      "required": true
+    }
+  ],
+  "soal": [
+    {
+      "title": "Tempe merupakan makanan khas Indonesia yang dibuat melalui proses fermentasi kedelai. Kandungan proteinnya cukup tinggi sehingga sering dijadikan sumber protein nabati. Saat ini tempe mulai dikenal dan dikonsumsi di berbagai negara. ",
+      "description": "",
+      "type": "CHECKBOX_GRID",
+      "columns": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Tempe merupakan hasil fermentasi kedelai.",
+          "entryId": "entry.931425886"
+        },
+        {
+          "label": "Teks menyatakan bahwa tempe berasal dari luar negeri.",
+          "entryId": "entry.978228745"
+        },
+        {
+          "label": "Kandungan protein menjadi salah satu keunggulan tempe.",
+          "entryId": "entry.54416944"
+        },
+        {
+          "label": "Sebagian isi teks berupa fakta.",
+          "entryId": "entry.1913803474"
+        },
+        {
+          "label": "Gagasan utama teks membahas manfaat dan pengenalan tempe.",
+          "entryId": "entry.77706071"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Indonesia memiliki beragam produk pangan lokal yang menjadi bagian dari kekayaan budaya bangsa. Makanan seperti tempe, tape, sagu, jagung, dan berbagai olahan umbi-umbian tidak hanya memiliki cita rasa khas, tetapi juga mengandung nilai gizi yang baik. Sayangnya, sebagian masyarakat masih lebih memilih makanan impor karena dianggap lebih modern. Padahal, mengonsumsi pangan lokal dapat membantu meningkatkan kesejahteraan petani sekaligus menjaga ketahanan pangan nasional.  ",
+      "description": "",
+      "type": "CHECKBOX_GRID",
+      "columns": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Teks menyajikan informasi mengenai keberagaman produk pangan lokal Indonesia.",
+          "entryId": "entry.1765443017"
+        },
+        {
+          "label": "Teks menyatakan bahwa pangan impor selalu lebih bergizi daripada pangan lokal.",
+          "entryId": "entry.1905547756"
+        },
+        {
+          "label": "Penulis berpendapat bahwa mengonsumsi pangan lokal dapat mendukung kesejahteraan petani.",
+          "entryId": "entry.679241345"
+        },
+        {
+          "label": "Isi teks memadukan fakta dan pendapat untuk meyakinkan pembaca.",
+          "entryId": "entry.1342474843"
+        },
+        {
+          "label": "Gagasan utama teks adalah pentingnya menghargai dan memanfaatkan produk pangan lokal Indonesia.",
+          "entryId": "entry.1549893013"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Di Papua dan Maluku, sagu menjadi makanan pokok bagi sebagian masyarakat. Tanaman sagu mampu tumbuh di lahan rawa dan tidak memerlukan banyak pupuk. Oleh sebab itu, sagu memiliki potensi sebagai sumber pangan alternatif di Indonesia. ",
+      "description": "",
+      "type": "CHECKBOX_GRID",
+      "columns": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Sagu merupakan makanan pokok di beberapa daerah Indonesia.",
+          "entryId": "entry.1886028789"
+        },
+        {
+          "label": "Semua masyarakat Indonesia menjadikan sagu sebagai makanan pokok.",
+          "entryId": "entry.1120452213"
+        },
+        {
+          "label": "Sagu berpotensi menjadi sumber pangan alternatif.",
+          "entryId": "entry.1776005486"
+        },
+        {
+          "label": "Isi teks hanya berisi pendapat tanpa fakta.",
+          "entryId": "entry.834721304"
+        },
+        {
+          "label": "Teks bertujuan memberikan informasi tentang manfaat sagu.",
+          "entryId": "entry.185632899"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Keripik singkong menjadi salah satu camilan khas Indonesia yang banyak diproduksi oleh pelaku UMKM. Berbagai inovasi rasa membuat produk ini semakin diminati masyarakat dan mampu bersaing di pasar nasional. ",
+      "description": "",
+      "type": "CHECKBOX_GRID",
+      "columns": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Keripik singkong merupakan produk pangan lokal.",
+          "entryId": "entry.1498435370"
+        },
+        {
+          "label": "Keripik singkong hanya dipasarkan di desa.Keripik singkong hanya dipasarkan di desa.",
+          "entryId": "entry.1081160883"
+        },
+        {
+          "label": "Inovasi rasa meningkatkan daya saing produk.",
+          "entryId": "entry.2062442974"
+        },
+        {
+          "label": "Teks menyampaikan informasi yang bersifat objektif.",
+          "entryId": "entry.617899248"
+        },
+        {
+          "label": "Gagasan utama teks membahas perkembangan keripik singkong.",
+          "entryId": "entry.1796462382"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Indonesia dikenal sebagai salah satu penghasil kopi terbaik di dunia. Kopi Gayo, Toraja, dan Kintamani memiliki cita rasa yang berbeda karena dipengaruhi kondisi alam masing-masing daerah. ",
+      "description": "",
+      "type": "CHECKBOX_GRID",
+      "columns": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Indonesia menghasilkan berbagai jenis kopi berkualitas.",
+          "entryId": "entry.2101875091"
+        },
+        {
+          "label": "Semua kopi Indonesia memiliki rasa yang sama.",
+          "entryId": "entry.1669646539"
+        },
+        {
+          "label": "Kondisi alam memengaruhi cita rasa kopi.",
+          "entryId": "entry.483437919"
+        },
+        {
+          "label": "Teks berisi informasi faktual",
+          "entryId": "entry.1482794929"
+        },
+        {
+          "label": "Teks menjelaskan keunggulan kopi lokal Indonesia.",
+          "entryId": "entry.2085824766"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Teks deskripsi bertujuan menggambarkan suatu objek secara rinci sehingga pembaca seolah-olah dapat melihat, mendengar, atau merasakan objek yang dijelaskan.\n\nPilih semua pernyataan yang merupakan ciri teks deskripsi!",
+      "description": "",
+      "type": "CHECKBOX",
+      "entryId": "entry.1579211220",
+      "choices": [
+        "A. Menggambarkan objek secara rinci.",
+        "B. Menggunakan pancaindra dalam penggambaran.",
+        "C. Berisi langkah-langkah melakukan sesuatu.",
+        "D. Menggunakan kata-kata yang mampu membangun imajinasi pembaca.",
+        "E. Menjelaskan objek secara konkret dan spesifik."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perhatikan kutipan berikut!\nMentari pagi menembus sela-sela dedaunan pinus yang menjulang tinggi. Kabut tipis perlahan menghilang, memperlihatkan hamparan rumput yang masih dipenuhi embun. Udara terasa sejuk, sementara aroma tanah basah bercampur wangi dedaunan memenuhi setiap tarikan napas.\nBerdasarkan kutipan tersebut, manakah simpulan yang paling tepat? Pilih semua jawaban yang sesuai.",
+      "description": "",
+      "type": "CHECKBOX",
+      "entryId": "entry.793508078",
+      "choices": [
+        "A. Penulis memanfaatkan lebih dari dua jenis pengindraan untuk membangun gambaran objek.",
+        "B. Kutipan lebih menonjolkan penyampaian informasi faktual daripada penciptaan kesan.",
+        "C. Pilihan kata dalam kutipan berfungsi membangun citraan sehingga pembaca seolah mengalami langsung suasana tersebut.",
+        "D. Kutipan menggunakan deskripsi yang bersifat objektif tanpa melibatkan kesan penulis.",
+        "E. Penggambaran objek dilakukan melalui rincian yang saling mendukung sehingga menghasilkan kesatuan suasana."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Seorang siswa menulis deskripsi berikut.\nMuseum itu memiliki koleksi benda bersejarah yang lengkap. Oleh karena itu, masyarakat sebaiknya sering mengunjunginya agar semakin mencintai budaya bangsa.\nPilih semua analisis yang tepat terhadap kutipan tersebut.",
+      "description": "",
+      "type": "CHECKBOX",
+      "entryId": "entry.1818602196",
+      "choices": [
+        "A. Bagian akhir kutipan menunjukkan pergeseran tujuan dari deskripsi menuju persuasi.",
+        "B. Seluruh isi kutipan mempertahankan karakteristik teks deskripsi secara konsisten.",
+        "C. Kalimat kedua lebih menonjolkan pendapat penulis daripada penggambaran objek.",
+        "D. Kutipan akan lebih sesuai sebagai teks deskripsi apabila bagian akhir diganti dengan rincian keadaan museum.",
+        "E. Kutipan telah memanfaatkan citraan secara optimal."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Bacalah kutipan teks berikut!\nTaman Hutan Kota Cendana menjadi salah satu ruang terbuka hijau yang banyak dikunjungi masyarakat. Memasuki kawasan tersebut, pengunjung disambut deretan pohon mahoni yang menjulang tinggi dan membentuk lorong alami yang teduh. Di sisi kanan jalan setapak, hamparan rumput hijau tampak terawat dengan bunga-bunga berwarna merah, kuning, dan ungu yang bermekaran. Suara gemericik air dari kolam kecil berpadu dengan kicauan burung yang sesekali hinggap di ranting pohon. Udara terasa sejuk karena embusan angin membawa aroma dedaunan yang masih basah setelah hujan semalam. Di beberapa sudut taman tersedia bangku kayu sederhana yang menghadap ke danau kecil, sehingga pengunjung dapat menikmati suasana dengan tenang. Kebersihan taman juga terjaga karena tempat sampah tersedia di berbagai titik dan para pengunjung tampak mematuhi aturan untuk tidak membuang sampah sembarangan.\nBerdasarkan isi kutipan tersebut, manakah pernyataan yang didukung oleh informasi dalam teks? Pilih semua jawaban yang sesuai.",
+      "description": "",
+      "type": "CHECKBOX",
+      "entryId": "entry.2138272985",
+      "choices": [
+        "A. Penulis memanfaatkan citraan visual untuk menggambarkan kondisi taman.",
+        "B. Penggambaran taman melibatkan lebih dari satu jenis pengindraan.",
+        "C. Fokus utama kutipan adalah menjelaskan sejarah pembangunan taman.",
+        "D. Suasana taman dibangun melalui rincian objek yang saling berkaitan.",
+        "E. Kutipan lebih banyak berisi pendapat tanpa didukung penggambaran objek."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Bacalah kutipan teks berikut!\nTaman Hutan Kota Cendana menjadi salah satu ruang terbuka hijau yang banyak dikunjungi masyarakat. Memasuki kawasan tersebut, pengunjung disambut deretan pohon mahoni yang menjulang tinggi dan membentuk lorong alami yang teduh. Di sisi kanan jalan setapak, hamparan rumput hijau tampak terawat dengan bunga-bunga berwarna merah, kuning, dan ungu yang bermekaran. Suara gemericik air dari kolam kecil berpadu dengan kicauan burung yang sesekali hinggap di ranting pohon. Udara terasa sejuk karena embusan angin membawa aroma dedaunan yang masih basah setelah hujan semalam. Di beberapa sudut taman tersedia bangku kayu sederhana yang menghadap ke danau kecil, sehingga pengunjung dapat menikmati suasana dengan tenang. Kebersihan taman juga terjaga karena tempat sampah tersedia di berbagai titik dan para pengunjung tampak mematuhi aturan untuk tidak membuang sampah sembarangan.\n\nJika kutipan tersebut dievaluasi berdasarkan karakteristik teks deskripsi, manakah hasil analisis yang paling tepat? Pilih semua jawaban yang sesuai.",
+      "description": "",
+      "type": "CHECKBOX",
+      "entryId": "entry.405483350",
+      "choices": [
+        "A. Penggunaan rincian objek membantu pembaca membayangkan suasana taman.A. Penggunaan rincian objek membantu pembaca membayangkan suasana taman.",
+        "B. Penulis berhasil membangun kesan tempat melalui pilihan diksi yang konkret.",
+        "C. Kutipan lebih tepat dikategorikan sebagai teks prosedur karena menjelaskan tempat secara runtut.",
+        "D. Penggunaan citraan bunyi dan penciuman memperkuat daya deskripsi teks.",
+        "E. Sebagian besar isi kutipan didominasi argumentasi penulis."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Bacalah kutipan teks berikut!\nTaman Hutan Kota Cendana menjadi salah satu ruang terbuka hijau yang banyak dikunjungi masyarakat. Memasuki kawasan tersebut, pengunjung disambut deretan pohon mahoni yang menjulang tinggi dan membentuk lorong alami yang teduh. Di sisi kanan jalan setapak, hamparan rumput hijau tampak terawat dengan bunga-bunga berwarna merah, kuning, dan ungu yang bermekaran. Suara gemericik air dari kolam kecil berpadu dengan kicauan burung yang sesekali hinggap di ranting pohon. Udara terasa sejuk karena embusan angin membawa aroma dedaunan yang masih basah setelah hujan semalam. Di beberapa sudut taman tersedia bangku kayu sederhana yang menghadap ke danau kecil, sehingga pengunjung dapat menikmati suasana dengan tenang. Kebersihan taman juga terjaga karena tempat sampah tersedia di berbagai titik dan para pengunjung tampak mematuhi aturan untuk tidak membuang sampah sembarangan.\nApabila kutipan tersebut akan direvisi agar kualitas deskripsinya semakin kuat, tindakan perbaikan manakah yang paling tepat? Pilih semua jawaban yang sesuai.",
+      "description": "",
+      "type": "CHECKBOX",
+      "entryId": "entry.83914846",
+      "choices": [
+        "A. Menambahkan rincian mengenai warna air danau atau bentuk permukaan kolam agar visualisasi lebih jelas.",
+        "B. Mengganti seluruh uraian menjadi data statistik jumlah pengunjung setiap hari.",
+        "C. Menambahkan penggambaran tekstur bangku atau hembusan angin sehingga citraan semakin kaya.",
+        "D. Menghapus rincian tentang suara dan aroma agar teks lebih ringkas.",
+        "E. Menambahkan rincian yang masih relevan tanpa mengubah fokus pada penggambaran taman."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Jodohkan pernyataan pada kolom A dengan jawaban yang paling tepat pada kolom B.",
+      "description": "",
+      "validation": {
+        "onePerCol": true
+      },
+      "type": "GRID",
+      "columns": [
+        "Latar",
+        "Orientasi",
+        "Tokoh Utama",
+        "Amanat",
+        "Konflik"
+      ],
+      "rows": [
+        {
+          "label": "Tokoh yang menjadi pusat cerita.",
+          "entryId": "entry.1424380239"
+        },
+        {
+          "label": "Tahap yang memperkenalkan tokoh dan latar.",
+          "entryId": "entry.894373734"
+        },
+        {
+          "label": "Tahap munculnya permasalahan dalam cerita.",
+          "entryId": "entry.521381033"
+        },
+        {
+          "label": "Nilai atau pesan yang ingin disampaikan pengarang.",
+          "entryId": "entry.1760772107"
+        },
+        {
+          "label": "Unsur yang menunjukkan tempat, waktu, dan suasana.",
+          "entryId": "entry.1293726639"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Bacalah setiap pernyataan dengan cermat. Tentukan pasangan jawaban yang paling tepat berdasarkan pemahaman Anda terhadap materi karya ilmiah dan cerpen. ",
+      "description": "",
+      "validation": {
+        "onePerCol": true
+      },
+      "type": "GRID",
+      "columns": [
+        "Hipotesis",
+        "Kutipan Tidak Langsung",
+        "Identitas Buku",
+        "Kutipan Langsung",
+        "Data"
+      ],
+      "rows": [
+        {
+          "label": "Informasi yang diperoleh melalui pengamatan.",
+          "entryId": "entry.1673980078"
+        },
+        {
+          "label": "Pendapat yang masih perlu dibuktikan.",
+          "entryId": "entry.1653609781"
+        },
+        {
+          "label": "Kutipan yang ditulis persis seperti sumbernya.",
+          "entryId": "entry.1864023910"
+        },
+        {
+          "label": "Kutipan yang ditulis kembali dengan bahasa sendiri.",
+          "entryId": "entry.409686318"
+        },
+        {
+          "label": "Keterangan mengenai identitas suatu buku.",
+          "entryId": "entry.2108267205"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Pilih jawaban yang tepat untuk setiap pernyataan pada tabel berikut. Pastikan setiap pilihan jawaban digunakan hanya satu kali. ",
+      "description": "",
+      "validation": {
+        "onePerCol": true
+      },
+      "type": "GRID",
+      "columns": [
+        "Lampiran",
+        "Halaman Judul",
+        "Kata Pengantar",
+        "Daftar Isi",
+        "Abstrak"
+      ],
+      "rows": [
+        {
+          "label": "Bagian yang memuat lampiran data.",
+          "entryId": "entry.64562183"
+        },
+        {
+          "label": "Daftar isi karya ilmiah.",
+          "entryId": "entry.1878299261"
+        },
+        {
+          "label": "Ucapan terima kasih penulis.",
+          "entryId": "entry.437218894"
+        },
+        {
+          "label": "Ringkasan isi penelitian.",
+          "entryId": "entry.541600087"
+        },
+        {
+          "label": "Bagian yang memuat identitas karya ilmiah.",
+          "entryId": "entry.687623460"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Analisislah setiap pernyataan, kemudian tentukan istilah yang paling tepat berdasarkan hubungan konsep, fungsi, dan ciri-cirinya.",
+      "description": "",
+      "validation": {
+        "onePerCol": true
+      },
+      "type": "GRID",
+      "columns": [
+        "Amanat",
+        "Konflik",
+        "Orientasi",
+        "Latar",
+        "Tokoh Utama"
+      ],
+      "rows": [
+        {
+          "label": "Tokoh yang menjadi pusat cerita.",
+          "entryId": "entry.1941175363"
+        },
+        {
+          "label": "Tahap pengenalan tokoh dan latar.",
+          "entryId": "entry.2044445002"
+        },
+        {
+          "label": "Tahap munculnya masalah.",
+          "entryId": "entry.1187394304"
+        },
+        {
+          "label": "Nilai yang ingin disampaikan pengarang.",
+          "entryId": "entry.1551410918"
+        },
+        {
+          "label": "Tempat, waktu, dan suasana cerita.",
+          "entryId": "entry.1213181770"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perhatikan kutipan teks berikut! \n\"Banyak siswa menganggap membawa botol minum sendiri tidak penting. Padahal, penggunaan botol sekali pakai setiap hari menghasilkan sampah plastik yang sulit terurai. Oleh karena itu, mulai hari ini biasakan membawa tumbler agar lingkungan sekolah menjadi lebih bersih.\"\n\nTujuan utama penulis dalam kutipan tersebut adalah....  ",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1531709087",
+      "choices": [
+        "A. menjelaskan proses daur ulang sampah plastik",
+        "B. mengajak pembaca mengurangi penggunaan plastik sekali pakai",
+        "C. menginformasikan jenis-jenis botol minum",
+        "D. membandingkan kualitas botol plastik dan tumbler",
+        "E. menceritakan pengalaman menggunakan tumbler"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perhatikan pernyataan berikut!\n\n1. Menampilkan data pendukung.\n2. Menggunakan kalimat ajakan.\n3. Menjelaskan kronologi suatu peristiwa.\n4. Menggunakan kata-kata emosional.\n5. Menyampaikan pendapat disertai alasan.\n \nCiri-ciri yang paling tepat menunjukkan teks persuasi adalah....  ",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1194563209",
+      "choices": [
+        "A. 1,2,3",
+        "B. 1,2,5",
+        "C. 2,3,4",
+        "D. 2,4,5",
+        "E. 1,3,5"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perhatikan kutipan berikut!\n\"Belajarlah setiap hari karena belajar itu penting.\"\nKalimat tersebut kurang efektif sebagai kalimat persuasi karena....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.2071332626",
+      "choices": [
+        "A. menggunakan bahasa baku",
+        "B. tidak memiliki fakta atau alasan yang memperkuat ajakan",
+        "C. terlalu panjang",
+        "D. menggunakan kata kerja aktif",
+        "E. tidak memiliki subjek"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perhatikan dua kalimat berikut!\n(1) \"Mari biasakan membaca buku selama 15 menit setiap hari.\"\n(2) \"Membaca buku merupakan kegiatan yang dilakukan banyak orang.\"\nKalimat yang lebih persuasif adalah....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1119085740",
+      "choices": [
+        "A. (1), karena mengandung ajakan langsung kepada pembaca.",
+        "B. (1), karena menjelaskan definisi membaca.",
+        "C. (2), karena menyampaikan informasi secara objektif.",
+        "D. (2), karena menggunakan kalimat berita.",
+        "E. Keduanya sama-sama bersifat persuasif."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perhatikan kutipan berikut!\n\"Data Dinas Kesehatan menunjukkan bahwa kurangnya aktivitas fisik meningkatkan risiko berbagai penyakit. Oleh sebab itu, lakukan olahraga minimal 30 menit setiap hari.\"\nHubungan antara fakta dan ajakan dalam kutipan tersebut adalah....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.2069185471",
+      "choices": [
+        "A. fakta digunakan sebagai hiburan",
+        "B. fakta menjadi bukti yang memperkuat ajakan",
+        "C. fakta digunakan untuk menjelaskan definisi",
+        "D. fakta bertentangan dengan ajakan",
+        "E. fakta hanya berfungsi sebagai pelengkap"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perhatikan teks berikut!\nKurangi Sampah Plastik Mulai dari Sekarang\nBerdasarkan data Kementerian Lingkungan Hidup dan Kehutanan (KLHK), Indonesia menghasilkan jutaan ton sampah plastik setiap tahun. Sebagian besar sampah tersebut berakhir di sungai dan laut sehingga mencemari lingkungan serta mengancam kehidupan berbagai makhluk hidup. Kondisi ini tidak dapat diatasi hanya oleh pemerintah. Seluruh masyarakat perlu ikut berperan melalui tindakan sederhana, seperti membawa tas belanja sendiri, menggunakan botol minum isi ulang, dan mengurangi penggunaan sedotan plastik sekali pakai. Meskipun perubahan tersebut tampak kecil, jika dilakukan secara konsisten oleh banyak orang, dampaknya akan sangat besar bagi kelestarian lingkungan. Oleh karena itu, marilah kita mulai mengurangi penggunaan plastik sekali pakai demi masa depan bumi yang lebih baik.\n  Tujuan utama penulis dalam teks tersebut adalah....  ",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.943181444",
+      "choices": [
+        "A. menjelaskan proses pengolahan sampah plastik menjadi barang baru.",
+        "B. memberikan informasi mengenai jenis-jenis sampah plastik.",
+        "C. mengajak masyarakat mengurangi penggunaan plastik sekali pakai.",
+        "D. menceritakan penyebab pencemaran lingkungan di Indonesia.",
+        "E. membandingkan kebijakan pemerintah dalam mengelola sampah."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Pernyataan yang menjadi argumen pendukung ajakan penulis adalah....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.124141683",
+      "choices": [
+        "A. Sampah plastik memiliki berbagai bentuk dan ukuran.",
+        "B. Pemerintah memiliki kewajiban menjaga kebersihan lingkungan.",
+        "C. Sampah plastik mencemari lingkungan dan mengancam kehidupan makhluk hidup.",
+        "D. Masyarakat menggunakan plastik setiap hari karena harganya murah.",
+        "E. Plastik merupakan bahan yang mudah ditemukan di berbagai tempat."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Jika kalimat berikut ditambahkan pada akhir teks,\n\"Karena itu, tidak ada alasan lagi untuk menunda kebiasaan ramah lingkungan.\"\npenambahan kalimat tersebut akan....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.13544179",
+      "choices": [
+        "A. memperlemah ajakan karena tidak disertai data.",
+        "B. memperkuat penegasan ajakan kepada pembaca.",
+        "C. mengubah teks menjadi teks eksplanasi.",
+        "D. menjadikan teks lebih bersifat naratif.",
+        "E. menghilangkan hubungan antara fakta dan ajakan."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Manakah kalimat yang paling tepat ditambahkan untuk memperkuat daya persuasi teks?",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1397514620",
+      "choices": [
+        "A. Plastik banyak digunakan di berbagai negara.",
+        "B. Setiap orang memiliki pendapat yang berbeda tentang lingkungan.",
+        "C. Menurut berbagai penelitian, penggunaan barang pakai ulang dapat mengurangi jumlah sampah plastik secara signifikan.",
+        "D. Banyak toko masih menyediakan kantong plastik bagi pembeli.",
+        "E. Sampah merupakan bagian dari aktivitas manusia."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Jika penulis ingin menyempurnakan teks agar lebih meyakinkan, bagian yang paling tepat untuk ditambahkan adalah....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.426130975",
+      "choices": [
+        "A. definisi tentang pengertian plastik.",
+        "B. cerita pengalaman pribadi tanpa hubungan dengan topik.",
+        "C. data atau hasil penelitian mengenai dampak pengurangan plastik terhadap lingkungan.",
+        "D. uraian panjang mengenai sejarah ditemukannya plastik.",
+        "E. daftar jenis-jenis plastik berdasarkan warna."
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Bagian struktur dalam cerpen yang memperkenalkan tokoh, latar, dan situasi awal cerita disebut....",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.1376335076",
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Puncak konflik dalam alur cerpen disebut....",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.294515416",
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Nilai yang berkaitan dengan ajaran tentang baik dan buruk perilaku tokoh dalam cerpen disebut nilai....",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.1549494402",
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Gambaran waktu, tempat, dan suasana dalam cerita disebut....",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.1363955331",
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Urutan peristiwa dalam sebuah cerita disebut....",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.822765487",
+      "required": true,
+      "sectionId": 1
+    }
+  ],
+  "tokenField": null
+}
