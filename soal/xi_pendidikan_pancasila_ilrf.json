@@ -1,0 +1,694 @@
+{
+  "title": "ASESMEN SUMATIF AKHIR SEMESTER",
+  "description": "MATA PELAJARAN : Pendidikan Kewarganegaraan\nKELAS                         : XI\nTAHUN PELAJARAN : 2026-2027\n\nTATA CARA MENGERJAKAN ASAS ONLINE:\n1. Sebelum memulai ujian marilah membaca doa menurut agama dan kepercayaan masing-masing.\n2. Ujian PSAT dapat dikerjakan menggunakan smartphone.\n3. Lengkapi isian biodata diri seperti nama lengkap dan kelas, gunakan huruf KAPITAL. Lalu klik menu berikutnya.\n4. Silahkan kerjakan soal ASAS\n5. Link soal akan ditutup sesuai dengan waktu yang telah ditentukan.\n6. Jika sudah selesai mengerjakan, jangan lupa untuk klik tombol kirim.\n7. Selamat mengerjakan.\n\n\"Menyontek akan membawamu semakin dalam ke jurang kebodohan, jadi kalian harus malu jika mendapat nilai tinggi tapi hasil menyontek\".",
+  "formAction": "https://docs.google.com/forms/d/e/1FAIpQLSewvYYL7Zpz_2fZ4km9uHlIrBzEjm8I10kNSrpXSc5NfRuwdQ/formResponse",
+  "pageHistory": "0,1",
+  "shuffleQuestions": true,
+  "entryTokenHash": "65a1fdcbbfc243ef613e37ee718919e5f651133a3dc989b41338da0f2e6de237",
+  "exitTokenHash": "b88138f5d7f26a05387abe3ac6f3409387939953885e7e39eae284dad38b53de",
+  "sections": {
+    "1": {
+      "title": "SOAL PILIHAN GANDA",
+      "desc": "Pilihlah jawaban yang tepat dan benar !"
+    }
+  },
+  "identitas": [
+    {
+      "title": "NAMA ",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.988149753",
+      "required": true
+    },
+    {
+      "title": "Kelas",
+      "description": "",
+      "type": "LIST",
+      "entryId": "entry.1331657610",
+      "choices": [
+        "XI A",
+        "XI B",
+        "XI C",
+        "XI D",
+        "XI E",
+        "XI F",
+        "XI G",
+        "XI H",
+        "XI I",
+        "XI J",
+        "XI K"
+      ],
+      "required": true
+    },
+    {
+      "title": "NOMOR PESERTA",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.1171565471",
+      "required": true
+    }
+  ],
+  "soal": [
+    {
+      "title": "Ideologi berasal dari kata idea yang berarti \"gagasan\", sedangkan konsep, pengertian dasar, cita-cita, adapun logos berarti...",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.932249093",
+      "choices": [
+        "Ilmu",
+        "Dasar",
+        "Negara",
+        "Pengetahuan"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Indonesia memiliki dasar kedudukan sebagai dasar negara Indonesia. Hal tersebut berarti Pancasila berfungsi sebagai...",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1443363939",
+      "choices": [
+        "Pedoman dalam penyelengara pemerintah negara",
+        "Sumber dari sagala hukum negara",
+        "Alat untuk menghapuskan keberagaman masayakat",
+        "landasan dalam membuat peraturan perundag-undangan",
+        "Dasar untuk golongan tertentu"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perkembangan teknologi informasi memberikan kemudahan bagi masyarakat untuk memperoleh dan menyebarkan informasi. Namun, kemudahan tersebut juga menimbulkan berbagai permasalahan, seperti penyebaran berita bohong, ujaran kebencian, dan perundungan di media sosial. Sebagai generasi muda, siswa diharapkan mampu menggunakan media digital secara bijak dengan tetap berpedoman pada nilai-nilai Pancasila\n\nBerdasarkan bacaan tersebut, tindakan yang mencerminkan penerapan Pancasila di media sosial adalah ....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.460360162",
+      "choices": [
+        "Memeriksa kebenaran informasi sebelum membagikannya.",
+        "Menghargai perbedaan pendapat di ruang digital.",
+        "Menyebarkan berita yang belum terbukti kebenarannya.",
+        "Menghindari komentar yang mengandung ujaran kebencian.",
+        "Mencari berita yang hoak kebenaranya"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "pandangan hidup bangsa dan ideolagi bangsa indoneisa adalah",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.926024428",
+      "choices": [
+        "Pancasila",
+        "ketatapan MPR",
+        "Burung Garuda",
+        "UUD NRI 1945",
+        "Kebudayan Nasinal Bangsa Indonesia"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Pancasila sarat dengan syarat jiwa dan semagat perjuangan bangsa untuk mewujudkan negara yang merdeka, bersatu, berdaudat, adil dan makmur. oleh karna itu, pancarsila sebagai idelogi nasional bangsa Indoneisa adalah ideologi... ",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1909855640",
+      "choices": [
+        "Terbuka",
+        "Tertutup",
+        "Dinamis",
+        "Reformasi",
+        "Perjuangn"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Makna Pancasila sebagai ideologi nasional adalah nilai-nilai yang terkandung dalam Pancasila menjadi...  ",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1800774226",
+      "choices": [
+        "Tujuan nasional bangsa Indonesia",
+        "Pandangan hidup bangsa indonesia",
+        "Cita-cita normatif penyenggara negara",
+        "Tunjuan dan panadangan hidup masyarakat indonesia",
+        "Pendoman hidupa dan pandagan hidup masyarakat indoneia"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Peraturan yang ditetapkan dalam hal ihwal kepentingan yang memaksa adalah...",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1243252076",
+      "choices": [
+        "Perpu",
+        "Perpers",
+        "Pergub",
+        "Kepres",
+        "Perda"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Peraturan pemerintah (PP) sebagai salah satu bagian dari peraturan perundang-undagan di tetpkan oleh...",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1974695196",
+      "choices": [
+        "Gubernur",
+        "Presiden",
+        "MPR",
+        "DPR",
+        "DPRD"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Proses perumusan UUD NRI Tahun 1945 melewati proses yang panjang. Proses perumusan  UUD untuk Nagara di Indoensia dilakukan sebelum Indonesia merdeka oleh...",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.432528365",
+      "choices": [
+        "PPKI",
+        "BPUPKI",
+        "Panitia Sembilan",
+        "Sokarno",
+        "Dokuritsi Junbi Inkai"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Peraturan perundang-undangan yang di buat dan ditetpkan oaleh presiden untuk menjalankan undang-undang sebagaimana mesatinya adalah...",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1064036576",
+      "choices": [
+        "Ketetapan MPR",
+        "Peraturan Presiden",
+        "Peraturan Pemerintah",
+        "Peraturan Daerah Provinsi",
+        "Peraturn Kabupaten dan Kota"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Kelima sila Pancasila tersusun secara hierarkis piramidal, artinya sila pertama menjiwai empat sila berikutnya secara utuh dan tidak dapat dipisahkan.\nImplikasi praktis susunan hierarkis piramidal Pancasila tersebut dalam pengambilan kebijakan publik di Indonesia adalah ....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.588022616",
+      "choices": [
+        "Kebijakan pemerataan ekonomi harus berlandaskan nilai ketuhanan, kemanusiaan, persatuan, dan musyawarah",
+        "Pemerintah dapat mengutamakan sila kelima meskipun mengabaikan perlindungan hak asasi manusia",
+        "Setiap warga negara bebas memilih satu sila yang paling sesuai dengan kepentingan kelompoknya",
+        "Sila pertama hanya mengatur urusan ibadah pribadi tanpa berkaitan dengan keadilan sosial",
+        "Pengambilan keputusan politik cukup mengandalkan suara terbanyak tanpa pertimbangan moral"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Pengembangan kecerdasan buatan di bidang kesehatan harus menjunjung martabat pasien serta menjamin akses layanan medis yang adil bagi seluruh warga negara.\nWacana tersebut menunjukkan keterkaitan erat antara nilai kemanusiaan dan keadilan sosial Pancasila dalam pengembangan sains karena ....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1814561621",
+      "choices": [
+        "Efisiensi algoritma medis ditempatkan lebih tinggi daripada keselamatan jiwa manusia",
+        "Inovasi teknologi diarahkan untuk memuliakan manusia dan mewujudkan kesejahteraan bersama",
+        "Akses layanan kesehatan berbasis teknologi hanya diprioritaskan bagi wilayah perkotaan",
+        "Standar etika penelitian ilmiah sepenuhnya diserahkan kepada mekanisme pasar bebas",
+        "Kemajuan sains dibatasi agar tidak mengubah pola pelayanan kesehatan tradisional"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Sila Kemanusiaan yang Adil dan Beradab menuntut setiap individu memperlakukan sesama manusia sesuai harkat dan martabatnya tanpa sikap diskriminatif.\nPerilaku pelajar kelas XI di lingkungan sekolah yang mencerminkan makna sila kedua Pancasila secara autentik adalah ....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1417350307",
+      "choices": [
+        "A. Membentuk kelompok belajar eksklusif berdasarkan kesamaan latar belakang ekonomi keluarga",
+        "B. Mengutamakan kemenangan kelompok sendiri saat lomba debat dengan merendahkan lawan",
+        "C. Membela hak teman yang mengalami perundungan siber tanpa memandang latar belakangnya",
+        "D. Menghindari kerja sama dengan teman yang memiliki pandangan berbeda dalam diskusi kelas",
+        "E. Menuntut perlakuan istimewa dari guru karena aktif dalam kepengurusan organisasi sekolah"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Sila Persatuan Indonesia menempatkan keselamatan dan keutuhan bangsa di atas kepentingan pribadi maupun golongan di tengah keberagaman masyarakat Nusantara.\nMakna mendalam sila ketiga Pancasila ketika masyarakat menghadapi polarisasi opini akibat disinformasi di media sosial adalah ....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.93394205",
+      "choices": [
+        "Menyeragamkan seluruh ekspresi budaya daerah menjadi satu identitas tunggal nasional",
+        "Membatasi ruang interaksi antarwarga yang berasal dari provinsi dan suku berbeda",
+        "Mengutamakan solidaritas kelompok sendiri meskipun memicu ketegangan sosial di publik",
+        "Merawat semangat kebangsaan dan solidaritas lintas identitas demi keutuhan NKRI",
+        "Menghapus kebebasan berpendapat masyarakat demi menciptakan ketertiban semu"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Dalam rapat pemilihan ketua panitia pentas seni, usulan konsep acara milik Raka tidak terpilih karena mayoritas peserta menyepakati konsep yang lebih inklusif.\nTindakan Raka yang mencerminkan pengamalan Pancasila dalam tindakan sehari-hari sesuai sila keempat adalah ....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1763911464",
+      "choices": [
+        "Mengundurkan diri dari kepanitiaan sebagai bentuk protes terhadap hasil keputusan rapat",
+        "Memengaruhi anggota panitia lain agar tidak menjalankan konsep acara yang telah disepakati",
+        "Menuntut ketua rapat mengulang pemungutan suara sampai usulannya memperoleh dukungan",
+        "Menyebarkan kritik bernada sinis terhadap panitia melalui akun media sosial pribadinya",
+        "Menerima keputusan musyawarah dengan lapang dada dan berkontribusi menyukseskan acara"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Pada periode Demokrasi Terpimpin (1959–1965), terjadi penyimpangan terhadap UUD NRI Tahun 1945, seperti pengangkatan presiden seumur hidup dan pembubaran DPR hasil pemilu.\nPelajaran penting dari periodisasi pelaksanaan demokrasi tersebut bagi penguatan sistem ketatanegaraan Indonesia masa kini adalah ....",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1034422687",
+      "choices": [
+        "Kekuasaan eksekutif perlu diperkuat tanpa batas agar pembangunan nasional berjalan cepat",
+        "Diperlukan pembatasan masa jabatan presiden serta mekanisme saling mengawasi antarlembaga negara",
+        "Lembaga perwakilan rakyat sebaiknya dibubarkan apabila berbeda pandangan dengan pemerintah",
+        "Dekrit kepala negara memiliki kedudukan hukum lebih tinggi daripada konstitusi tertulis",
+        "Pemilihan umum secara berkala dapat ditunda demi menjaga stabilitas politik jangka panjang"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Makah pertanyaan beriakat yang sesuai dan tiak susai, Berikan tanda (v) pada kolom yang tepat.",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "Sesuai",
+        "Tidak Sesuai"
+      ],
+      "rows": [
+        {
+          "label": "Dilihat dari fungsinya, ideologi negata-negara di duania dapat dibedakan menajadi dua tipe, yaitua ideologai terbuka dan ideolagi tertutup",
+          "entryId": "entry.1116935745"
+        },
+        {
+          "label": "Sebuah ideologi disebut Ideologi yanag pragmatis apabila  tidak ada rumusan sistematis dan pelaksanaanya tidak awasi oleh aparar pemerintah",
+          "entryId": "entry.1891275712"
+        },
+        {
+          "label": "Nilai-nilai  sebuah ideologi mempengaruhi para penagnutnya uantu bersikap atau bertindak sesuai apa yang  dianggap benar dan adil",
+          "entryId": "entry.2123747143"
+        },
+        {
+          "label": "orang-oarang yang getol mewujudkan ideologianya adalah orang kesadaran idelogian yang dangkal",
+          "entryId": "entry.1202382753"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Manakah pernyataan berikut yang merupakan karaktertiktik ideologi tarbuka dan ideologi tetutup? berikan tanda centrang (v) pada kolom yang tersedia..",
+      "description": "Kita mulai literasi yukkk....",
+      "type": "GRID",
+      "columns": [
+        "Ideologi Terbuka",
+        "Ideolog Tetutup"
+      ],
+      "rows": [
+        {
+          "label": "Memuat ajaran denagan penerapan yang bersikap muthak, dogmatis dan apriori",
+          "entryId": "entry.145167173"
+        },
+        {
+          "label": "Mendorong penguasa untuk berlaku sebagai representasi negara dan bertindak secara totaliter untuk memastikan terwujukannya ideologi dalam seluruh bidang kehideupan",
+          "entryId": "entry.453313755"
+        },
+        {
+          "label": "Bersumber dari negara atau pengusa sehinga nilainya tidak mengakomodasi keberagaman yang ada dalam masyakat ",
+          "entryId": "entry.1191445120"
+        },
+        {
+          "label": "Mmeliki nilai dan cita-cita yang di gali dari keyakinan rohani, budaya, moral masyarakat. Bukan diciptakan oleh negara",
+          "entryId": "entry.1673533781"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Beri tanda centag (v) pada pernyataan yang seuai ataupun tidak sesuai dengan isi teks pda kolom yang tersedia...",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "Sesuai",
+        "Tidak Sesuai"
+      ],
+      "rows": [
+        {
+          "label": "Landasan pokok dalam penyelengara Negara Indonesia adalah nilai yang terkandung dalam pancasila",
+          "entryId": "entry.168533983"
+        },
+        {
+          "label": "Menjaga keselarasan antara hak dan kewajiban asasi adalah salaha satu bentuk penerapan pemenuhan HAM di Indonesia",
+          "entryId": "entry.621205501"
+        },
+        {
+          "label": "Demokrasi yang di tetapkan di Indonesia adalah demokrasi parlementer yang tumbuh dai tradsi atau nilai-lai budaya",
+          "entryId": "entry.1892083484"
+        },
+        {
+          "label": "Musyawarah untuk mufakat yang dilaksanakan dalam semagat kekelurgaan adalah landasan sistem demokrasi",
+          "entryId": "entry.1116297577"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Tentutakanlah kesesuain pernyataan-pernyataan berikut dengan memberikan tanda centang (v) pada kolom yang tepat",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "Sesuai",
+        "Tidak Sesuai"
+      ],
+      "rows": [
+        {
+          "label": "Pancasila merupkan pandangan hidup bangsa sekaligus sebagai dasar negara",
+          "entryId": "entry.190937275"
+        },
+        {
+          "label": "Pancasila dirumuskan dari nilanilai yang luhur ",
+          "entryId": "entry.592504570"
+        },
+        {
+          "label": "Perwujudan atau pengalaman nilai yang terkandung dalam pancasila hanya dapat dilaksanakan di lingkunangan berbangsa dan bernegara ",
+          "entryId": "entry.935483024"
+        },
+        {
+          "label": "Pengalaman nilai Pancasila hanya dapat diamalkan oleh lembaga-lembaga negara",
+          "entryId": "entry.2095637206"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Perhatikan pernyataan-peryataan berikut yang merupakan pendapat David militer tenteng ideoliogi di taunjukan oleh nomor... \n",
+      "description": "",
+      "validation": {
+        "min": 2
+      },
+      "type": "CHECKBOX",
+      "entryId": "entry.199235558",
+      "choices": [
+        "Sekumpulan gagasan, idea, dan keyakinan",
+        "Seperangkat keyakinan alam sosial dan politik",
+        "Sekumpulan kepercayaan yanag menyeleruh dan sistem yang berbagai bidang",
+        "Memberi makna kepada sesutu dalam masyarat dan membinging respons praktis terhadapnya"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Peryataan yanag merupakan ciri- ciri ideologi terbuka di tunjukan oleh nonor...",
+      "description": "",
+      "validation": {
+        "min": 2
+      },
+      "type": "CHECKBOX",
+      "entryId": "entry.1593816520",
+      "choices": [
+        "Nilai dan cita-citanya tidak di paksakana dari luar",
+        "Bukan berupa nalai-nilai dan cita-cita",
+        "Hasil musyawarah dan konsensus masyarakat",
+        "Kepercayaan dan kesetian ideologis yang kaku",
+        "Tidak adanya Nilai fraktis"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Peryatan yang merupakan ciri-ciri ideogi tertutup ditunjukan oleh nomor...",
+      "description": "",
+      "validation": {
+        "min": 2
+      },
+      "type": "CHECKBOX",
+      "entryId": "entry.2104681562",
+      "choices": [
+        "Bersifat dinamis dan reformis",
+        "Nilai-nilai dan cita-cita digali kekayaan rohani",
+        "Bukan merepuakan cita yang sudah hidup dalam masyarakat",
+        "Bukan berupa nialai-nilai dan cita-cita",
+        "Hasil musyawarah dan konsensus masyrakat"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Peryataan yang menujukan sifat ideologi Pancasila di tunjukn oleh nomor...",
+      "description": "",
+      "validation": {
+        "min": 3
+      },
+      "type": "CHECKBOX",
+      "entryId": "entry.1888237767",
+      "choices": [
+        "Kaku",
+        "Dinamis",
+        "Reformasi",
+        "Ketuhanan",
+        "Intrumental"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Pertanyaan yanag menunjukan perwujudan nilai -nilai pancasila dam bidang ekonomi ditunjukan oleh nomor... ",
+      "description": "",
+      "validation": {
+        "min": 2
+      },
+      "type": "CHECKBOX",
+      "entryId": "entry.1417938549",
+      "choices": [
+        "Cabang- cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai",
+        "Mengembangkan nilai-nilai persamaan satatus sosial dan menghalangi perkembagan niali feodalisme",
+        "Perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan",
+        "Menjaga agar nilai eksklisivitas dan kedaerahan yang sempit tidak berkebang"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Pernyataan yanag menunjukan unsur mengenai batasan tentang ideolagi ditunjukan oleh nomor... ",
+      "description": "",
+      "validation": {
+        "min": 2
+      },
+      "type": "CHECKBOX",
+      "entryId": "entry.1353559276",
+      "choices": [
+        "Gagasam vital yang diyakini keberannya",
+        "Bersumber dari pikiran manusia",
+        "Tersusun secara sistematis",
+        "Sulalu menuntut keterlibatan optimal atas dasar loyalitas",
+        "Mempunyai tujuan dan arah yang jelas"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Peryataan yang menunjukan contoh perwujudan nilai-nilai pancasila dibidang pertahanan dan keamanan ditunjukan oleh nomor...",
+      "description": "",
+      "validation": {
+        "min": 2
+      },
+      "type": "CHECKBOX",
+      "entryId": "entry.1602915153",
+      "choices": [
+        "Ardi mengikuti pelatiahan bela negara bersama teman sebayanya",
+        "Perkanomian negara yang disusun sebagai usaha bersama berdasarakan atas kekeluarganaan",
+        "Nina memepelajari tari jaipong",
+        "aksa memutuskan untuk mengikuti seleksi Tentara Nasional Indonesia",
+        "Nia mengikuti kegiatan senam bersama dengan teman-temannya"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Pasangkanlah pernyataan atau konsep pada Baris  dengan istilah atau jawaban yang tepat pada ini Kolom di bawah ini!",
+      "description": "Jangan pilih lebih dari satu baris ataupun kolom yang sama!",
+      "validation": {
+        "onePerCol": true
+      },
+      "type": "GRID",
+      "columns": [
+        "PPKI",
+        "BPUPKI",
+        "Ir. Soekarno",
+        "Piagam Jakarta"
+      ],
+      "rows": [
+        {
+          "label": "Naskah hasil kesepakatan panitia sembilan pada 22 juni 1945 yang memuat dasar negara",
+          "entryId": "entry.1121373612"
+        },
+        {
+          "label": "Tokoh yang menyampaikan lima asas dasar negara pada 1 Juni 1945 dan memperkenalkan istilah \"Pancasila\".",
+          "entryId": "entry.1463634794"
+        },
+        {
+          "label": "Badan yang dibentuk Jepang pada 29 April 1945 untuk menyelidiki kesiapan kemerdekaan Indonesia dan merumuskan dasar negara.",
+          "entryId": "entry.1528493615"
+        },
+        {
+          "label": "Lembaga yang mengesahkan UUD NRI Tahun 1945 dan menetapkan Pancasila sebagai dasar negara pada 18 Agustus 1945.",
+          "entryId": "entry.1403805578"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Jodohkanlah pertanyaan di kolom kiri dengan jawaban yang tepat di kolom kanan!",
+      "description": "Jangan pilih lebih dari satu baris ataupun kolom yang sama!",
+      "validation": {
+        "onePerCol": true
+      },
+      "type": "GRID",
+      "columns": [
+        "Kekuasaan Eksekutif",
+        "Sila Ketuhanan Yang Maha Esa",
+        "Sila Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+        "Gotong royong"
+      ],
+      "rows": [
+        {
+          "label": "Bentuk penerapan nilai sila ketiga Pancasila dalam menjaga kerukunan di tengah keberagaman suku dan budaya.",
+          "entryId": "entry.531914598"
+        },
+        {
+          "label": "Kekuasaan untuk menjalankan undang-undang dan menyelenggarakan pemerintahan negara yang dipegang oleh Presiden.",
+          "entryId": "entry.1555260939"
+        },
+        {
+          "label": "Sikap mengutamakan musyawarah untuk mencapai mufakat dalam mengambil keputusan bersama di lingkungan sekolah.",
+          "entryId": "entry.1334955968"
+        },
+        {
+          "label": "Nilai dasar Pancasila yang mencerminkan sikap saling menghormati kebebasan beribadah antarumat beragama.",
+          "entryId": "entry.1279784418"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Jodohkanlah pernyataan di bawah ini!",
+      "description": "",
+      "validation": {
+        "onePerCol": true
+      },
+      "type": "GRID",
+      "columns": [
+        "Demokrasi Parlementer",
+        "Demokrasi Pancasila"
+      ],
+      "rows": [
+        {
+          "label": "rinsip demokrasi yang menempatkan rakyat sebagai pemegang kekuasaan tertinggi melalui perwakilan yang sah",
+          "entryId": "entry.1121665232"
+        },
+        {
+          "label": "Masa kepemimpinan nasional di Indonesia yang ditandai dengan dikeluarkannya Dekrit Presiden 5 Juli 1959.",
+          "entryId": "entry.932486798"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "jodohkanlah pernyataan berikut ini!",
+      "description": "",
+      "validation": {
+        "onePerCol": true
+      },
+      "type": "GRID",
+      "columns": [
+        "Demokrasi Terpimpin",
+        "Kedaulatan Rakyat",
+        "Sila Ketuhanan Yang Maha Esa (Sila 1)"
+      ],
+      "rows": [
+        {
+          "label": "Sistem demokrasi di mana kabinet bertanggung jawab penuh kepada parlemen (DPR), sehingga rentan jatuh bangun.",
+          "entryId": "entry.1027308087"
+        },
+        {
+          "label": "Nilai dasar Pancasila yang mengikat seluruh sila agar tercipta keharmonisan hidup beragama dan bermasyarakat.",
+          "entryId": "entry.735026499"
+        },
+        {
+          "label": "Asas penyelenggaraan pemilu di Indonesia yang menjamin kebebasan memilih tanpa tekanan dari pihak manapun",
+          "entryId": "entry.607851471"
+        }
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Ideologi adalah seperangkat gagasan yang membentuk  landasan teori ekonomi dan politik  atau yang di pengagasi oleh seseorang atau sekolompok orang. ideologi dapat dibedakan meadi dua, yaitu ideologi tertutup dan tertubuka. jelaskan perbedaan keduanaya!\n",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.465430967",
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "sebagai warga negara Indonesia Negara Indonesia. sebagaimana seharharusnya sikap kita untuk meghadapi oerkembgan zaman dangan makin banyaknya ideologi baru yang terus bermunculan? jalaskan pendap anda.",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.1961211238",
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Mengapa sila-sila pencasila merupakan satu kasatuan yanag tidak dapat dipisahkan? jelaskan",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.152770888",
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Sebagai waraga negara indonesia, kita harus menaati segala peraturan yanag telah di hasikan lembag-lembaga negara. Perilaku yanag petuah terhadapperaturan perundang-undanag dapat dialakukan di lingkungan sekolah. jelaskan contoh perilaku patuh terhap peraturan perundang-undangan di lingkungan sekolah....",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.492095647",
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "Tuliskan contoh pelangaran hukum di lingkungan sekolah, Masyarakat, Keluraga. masiang-masiang 3 contoh...",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.1838714252",
+      "required": true,
+      "sectionId": 1
+    }
+  ],
+  "tokenField": null
+}
