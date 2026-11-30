@@ -735,15 +735,16 @@
   async function sendToFirebaseWithRetry(mapelKey, payload, onProgress) {
     const endpoint = `${FIREBASE_DB_URL}/jawaban/${encodeURIComponent(mapelKey)}.json`;
     const bodyStr = JSON.stringify(payload);
-    const maxAttempts = 3;
+    const maxAttempts = 5;
 
-    await delayMs(Math.floor(Math.random() * 1500));
+    await delayMs(Math.floor(Math.random() * 4000));
 
     let lastErr = 'Gagal terhubung ke server.';
     for (let attempt = 1; attempt <= maxAttempts; attempt++) {
       if (attempt > 1) {
-        if (onProgress) onProgress(`Mencoba ulang (${attempt}/${maxAttempts})...`);
-        await delayMs(1000 + Math.floor(Math.random() * 2000));
+        if (onProgress) onProgress('Mengirim...');
+        const baseDelay = 1200 * (attempt - 1);
+        await delayMs(baseDelay + Math.floor(Math.random() * 2500));
       }
 
       const controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
