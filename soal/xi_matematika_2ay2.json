@@ -1,0 +1,566 @@
+{
+  "title": "ASESMEN SUMATIF AKHIR SEMESTER",
+  "description": "MATA PELAJARAN     : MATEMATIKA\nKELAS                               : XI\nTAHUN PELAJARAN   : 2026-2027\n\nTATA CARA MENGERJAKAN ASAS :\n1. Sebelum memulai penilaian marilah membaca doa menurut agama dan kepercayaan masing-masing.\n2. Ulangan dapat dikerjakan menggunakan smartphone\n3. Pastikan kalian memiliki aplikasi sekolah terbaru\n4. Lengkapi isian biodata diri seperti nama lengkap dan kelas, gunakan huruf KAPITAL. \n5. Silahkan kerjakan soal ASAS \n6. Link soal akan ditutup sesuai dengan waktu yang telah ditentukan.\n7. Jika sudah selesai mengerjakan, jangan lupa untuk klik tombol kirim.\n8. Selamat mengerjakan.\n\n\"Menyontek akan membawamu semakin dalam ke jurang kebodohan, jadi kalian harus malu jika mendapat nilai tinggi tapi hasil menyontek\".",
+  "formAction": "https://docs.google.com/forms/d/e/1FAIpQLScn3S08T3nDhyXFKa6rrz4H7RZYniy2r-EQeLpb3EVhW_gF8A/formResponse",
+  "pageHistory": "0,1,2,3,4,5",
+  "shuffleQuestions": true,
+  "entryTokenHash": "7247eecf9be7d68583c89eabecf1695ec96a882da20a170d9b623ee8b9e76e40",
+  "exitTokenHash": "9f5f0b0218811f12146dd6b8f40d441fb1070a553a370648088652821000e923",
+  "sections": {
+    "1": {
+      "title": "SOAL PILIHAN GANDA",
+      "desc": ""
+    },
+    "2": {
+      "title": "SOAL MENJODOHKAN",
+      "desc": ""
+    },
+    "3": {
+      "title": "SOAL BENAR SALAH",
+      "desc": ""
+    },
+    "4": {
+      "title": "SOAL JAWABAN SINGKAT",
+      "desc": ""
+    },
+    "5": {
+      "title": "Untitled Section",
+      "desc": ""
+    }
+  },
+  "identitas": [
+    {
+      "title": "NAMA (HURUF KAPITAL)",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.870751484",
+      "required": true
+    },
+    {
+      "title": "KELAS XI",
+      "description": "",
+      "type": "LIST",
+      "entryId": "entry.749489057",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K"
+      ],
+      "required": true
+    },
+    {
+      "title": "NOMOR PESERTA",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.891589937",
+      "required": true
+    }
+  ],
+  "soal": [
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/61d54d7dfd0a7b8e.png",
+          "caption": ""
+        }
+      ],
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.2103771581",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/7972d5661ccead2a.png",
+          "caption": ""
+        }
+      ],
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.2047522819",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "ket: x = pak buku",
+      "description": "",
+      "images": [
+        {
+          "url": "img/a7caec04fe11dd9b.png",
+          "caption": ""
+        }
+      ],
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.224006751",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/19c8419b473296e3.png",
+          "caption": ""
+        }
+      ],
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.17357600",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/03cd376e4f1308c0.png",
+          "caption": ""
+        }
+      ],
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1095318560",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/6cc67aa7fda1fc59.png",
+          "caption": ""
+        }
+      ],
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1199112976",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/8aa6b06eae80ddc4.png",
+          "caption": ""
+        }
+      ],
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1537703237",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "required": true,
+      "sectionId": 1
+    },
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/caee0963b03d71e4.png",
+          "caption": ""
+        }
+      ],
+      "type": "GRID",
+      "columns": [
+        "2",
+        "3",
+        "4"
+      ],
+      "rows": [
+        {
+          "label": "NOMOR 1",
+          "entryId": "entry.922242642"
+        },
+        {
+          "label": "NOMOR 2",
+          "entryId": "entry.831850754"
+        }
+      ],
+      "required": true,
+      "sectionId": 2
+    },
+    {
+      "title": "F(x) = 3x - 2\nG(x) = 2x + 5\nH(x) = x - 1\nI(x) = x + 4",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "1",
+        "2",
+        "6",
+        "7"
+      ],
+      "rows": [
+        {
+          "label": "(F0G)(-1)",
+          "entryId": "entry.207811938"
+        },
+        {
+          "label": "(G0H)(-1)",
+          "entryId": "entry.260227626"
+        },
+        {
+          "label": "(H0I)(-1)",
+          "entryId": "entry.304374992"
+        }
+      ],
+      "required": true,
+      "sectionId": 2
+    },
+    {
+      "title": "Barisan Aritmatika\nLengkapi titik-titik berikut:",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "2",
+        "7",
+        "12",
+        "17",
+        "23"
+      ],
+      "rows": [
+        {
+          "label": "7 .... 39",
+          "entryId": "entry.1732704811"
+        },
+        {
+          "label": "26 .... 8",
+          "entryId": "entry.685574430"
+        },
+        {
+          "label": "11 .... -7",
+          "entryId": "entry.1252079178"
+        },
+        {
+          "label": "-3 .... 27",
+          "entryId": "entry.268038608"
+        }
+      ],
+      "required": true,
+      "sectionId": 2
+    },
+    {
+      "title": "Deret Aritmatika\nTentukan S4",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "-4",
+        "-2",
+        "14",
+        "16"
+      ],
+      "rows": [
+        {
+          "label": "28 + 9 + (-10)",
+          "entryId": "entry.1922972256"
+        },
+        {
+          "label": "-37 + (-13) + 11",
+          "entryId": "entry.628197090"
+        },
+        {
+          "label": "-50 + (-14) + 22",
+          "entryId": "entry.2134639222"
+        }
+      ],
+      "required": true,
+      "sectionId": 2
+    },
+    {
+      "title": "Barisan Geometri\nLanjutkan suku berikutnya",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "-304",
+        "-291",
+        "161",
+        "283"
+      ],
+      "rows": [
+        {
+          "label": "55223  7889  1127",
+          "entryId": "entry.288225890"
+        },
+        {
+          "label": "7857  -2619  873",
+          "entryId": "entry.1661086598"
+        },
+        {
+          "label": "-2432  -1216  -608",
+          "entryId": "entry.601927238"
+        }
+      ],
+      "required": true,
+      "sectionId": 2
+    },
+    {
+      "title": "Deret Geometri\nTentukan S3",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "-2548",
+        "-1108",
+        "1281",
+        "2795"
+      ],
+      "rows": [
+        {
+          "label": "a = 7 dan r = 13",
+          "entryId": "entry.1898066860"
+        },
+        {
+          "label": "a = 215 dan r = -4",
+          "entryId": "entry.2076930295"
+        },
+        {
+          "label": "a = -28 dan r = 9",
+          "entryId": "entry.1279903188"
+        }
+      ],
+      "required": true,
+      "sectionId": 2
+    },
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/98aa2c721487dbb6.png",
+          "caption": ""
+        }
+      ],
+      "type": "GRID",
+      "columns": [
+        "BENAR",
+        "SALAH"
+      ],
+      "rows": [
+        {
+          "label": "NOMOR 1",
+          "entryId": "entry.94816803"
+        },
+        {
+          "label": "NOMOR 2",
+          "entryId": "entry.1582397619"
+        }
+      ],
+      "required": true,
+      "sectionId": 3
+    },
+    {
+      "title": "",
+      "description": "",
+      "images": [
+        {
+          "url": "img/765d0ebad4a48f71.png",
+          "caption": ""
+        }
+      ],
+      "type": "GRID",
+      "columns": [
+        "BENAR",
+        "SALAH"
+      ],
+      "rows": [
+        {
+          "label": "NOMOR 1",
+          "entryId": "entry.867876974"
+        },
+        {
+          "label": "NOMOR 2",
+          "entryId": "entry.928460463"
+        }
+      ],
+      "required": true,
+      "sectionId": 3
+    },
+    {
+      "title": "Barisan Aritmatika",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "BENAR",
+        "SALAH"
+      ],
+      "rows": [
+        {
+          "label": "Jika a = 11 dan U3 = -57 Maka b = 34",
+          "entryId": "entry.2003018099"
+        },
+        {
+          "label": "Jika a = -25 dan U3 = 49 Maka b = -37",
+          "entryId": "entry.406116633"
+        }
+      ],
+      "required": true,
+      "sectionId": 3
+    },
+    {
+      "title": "Deret Aritmatika",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "BENAR",
+        "SALAH"
+      ],
+      "rows": [
+        {
+          "label": "Jika -19 + ... + 17 Maka S3 = -3",
+          "entryId": "entry.1462050297"
+        },
+        {
+          "label": "Jika 32 + ... + -10 Maka S3 = 11",
+          "entryId": "entry.1448551786"
+        }
+      ],
+      "required": true,
+      "sectionId": 3
+    },
+    {
+      "title": "Barisan Geometri",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "BENAR",
+        "SALAH"
+      ],
+      "rows": [
+        {
+          "label": "Jika U3 = -4416 dan U4 = 17664 Maka a = 276",
+          "entryId": "entry.1667023515"
+        },
+        {
+          "label": "Jika U3 = 873 dan U4 = -291 Maka a = 7857",
+          "entryId": "entry.338840498"
+        },
+        {
+          "label": "Jika U3 = -608 dan U4 = -304 Maka a = -2432",
+          "entryId": "entry.1509702111"
+        }
+      ],
+      "required": true,
+      "sectionId": 3
+    },
+    {
+      "title": "Deret Geometri",
+      "description": "",
+      "type": "GRID",
+      "columns": [
+        "BENAR",
+        "SALAH"
+      ],
+      "rows": [
+        {
+          "label": "Jika r = 23 dan U3 = 3174 Maka S3 = 3318",
+          "entryId": "entry.1297606958"
+        },
+        {
+          "label": "Jika r = -7 dan U3 = 1666 Maka S3 = -1462",
+          "entryId": "entry.1836098851"
+        },
+        {
+          "label": "Jika r = -3 dan U3 = -1503 Maka S3 = -1169",
+          "entryId": "entry.1176989311"
+        }
+      ],
+      "required": true,
+      "sectionId": 3
+    },
+    {
+      "title": "Pak Budi adalah Wali Kelas Xe dari salah satu sekolah negeri di Kabupaten Bekasi. Minggu ini Pak Budi sedang sakit sehingga tidak bisa masuk kelas. Murid-murid kelas Xe berencana untuk menjenguk Pak Budi di rumahnya. Mereka berencana akan membawakan Pak Budi buah-buahan. Ani, Musa, dan Ibnu merupakan murid dari kelas Xe yang ditugaskan untuk membeli buah di Pasar. Ani membeli 1 kg jeruk, Musa membeli 2 kg apel, dan Ibnu membeli 2 kg pisang. Buah-buahan yang sudah dibeli kemudian digabungkan ke dalam satu tempat. Ternyata ada beberapa buah yang terlihat kurang baik sehingga perlu dipisahkan. Terdapat 3 buah jeruk yang busuk, 2 buah apel yang busuk, dan 3 buah pisang yang belum matang. Kemudian Musa bergegas untuk membeli kembali buah-buahan di Pasar. Musa membeli 1/3 kg jeruk mendapatkan 4 buah, 1/2 kg apel mendapatkan 5 buah, dan 1/4 kg pisang mendapatkan 3 buah. Setelah semua buah terkumpul dan tersusun rapih, lalu mereka menuju ke rumah Pak Budi dengan mengendarai sepeda motor. Dalam perjalanan menuju rumah Pak Budi ada beberapa buah yang terjatuh ke dalam kobangan lumpur pinggir jalan, yaitu 2 buah jeruk dan 1 buah apel. Tentukan berapa banyak buah yang akan diterima oleh Pak Budi? (JAWABAN HANYA BERUPA ANGKA SAJA)",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.1098533846",
+      "required": true,
+      "sectionId": 4
+    },
+    {
+      "title": "Jika sebuah gedung pertunjukan memiliki 10 baris kursi. Baris pertama berisi 15 kursi, baris kedua berisi 20 kursi, baris ketiga berisi 25 kursi, dan begitu seterusnya dengan pola pertambahan yang sama. Maka berapakah banyak kursi pada baris kedelapan? (JAWABAN HANYA BERUPA ANGKA SAJA)",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.474946756",
+      "required": true,
+      "sectionId": 4
+    },
+    {
+      "title": "Seorang Petani memanen buah jeruk dan hasil panennya tiap hari bertambah dengan jumlah yang tetap. Pada hari pertama ia memanen 10 buah jeruk, hari kedua 14 buah jeruk, dan hari ketiga 18 buah jeruk, dan seterusnya hingga hari ke-4. Berapa jumlah seluruh buah jeruk yang ia panen selama 4 hari? (JAWABAN HANYA BERUPA ANGKA SAJA)",
+      "description": "",
+      "type": "TEXT",
+      "entryId": "entry.155663711",
+      "required": true,
+      "sectionId": 4
+    },
+    {
+      "title": "JIKA SUDAH YAKIN DENGAN JAWABANNYA\nSILAHKAN PILIH \"YA\" DAN \"Kirim\"",
+      "description": "",
+      "type": "MULTIPLE_CHOICE",
+      "entryId": "entry.1752511470",
+      "choices": [
+        "YA"
+      ],
+      "required": true,
+      "sectionId": 5
+    }
+  ],
+  "tokenField": null
+}
