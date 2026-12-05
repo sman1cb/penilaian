@@ -591,9 +591,8 @@
 
 <script>
   const FIREBASE_DB_URL = 'https://backup-asesmen-default-rtdb.asia-southeast1.firebasedatabase.app';
-  const MASTER_ENTRY_CODES = [95, 105, 97, 111, 106, 117, 111, 87];
-  const MASTER_EXIT_CODES  = [95, 105, 97, 111, 106, 117, 111, 88];
 
+  let globalConfig = { masterEntryHash: '', masterExitHash: '' };
   let quiz = null;
   let orderedSoal = [];
   let answers = {};
@@ -607,6 +606,8 @@
   let storageKey = '';
   let fontStep = 0;
   let saveTimer = null;
+  let isCheckingEntry = false;
+  let isCheckingExit = false;
   let isSubmitting = false;
   let zoomLevel = 0;
 
@@ -747,12 +748,37 @@
     return null;
   }
 
-  function decodeMasterToken(codes) {
-    return codes.map((n, i) => String.fromCharCode(n - 17 - i * 3)).join('');
+  async function fetchGlobalConfigFresh(timeoutMs) {
+    if (navigator.onLine === false) return globalConfig;
+    const baseUrl = FIREBASE_DB_URL.replace(/\/+$/, '');
+    const endpoint = baseUrl + '/config/pengaman.json';
+    try {
+      const res = await fetchWithTimeout(endpoint, { method: 'GET', cache: 'no-store' }, timeoutMs || 3500);
+      if (res.ok) {
+        const data = await res.json().catch(() => null);
+        if (data && typeof data === 'object') {
+          globalConfig = {
+            masterEntryHash: typeof data.masterEntryHash === 'string' ? data.masterEntryHash.trim().toLowerCase() : '',
+            masterExitHash: typeof data.masterExitHash === 'string' ? data.masterExitHash.trim().toLowerCase() : ''
+          };
+        } else {
+          globalConfig = { masterEntryHash: '', masterExitHash: '' };
+        }
+      }
+    } catch (e) {
+      // Tetap gunakan globalConfig terakhir jika jaringan lambat/terputus
+    }
+    return globalConfig;
   }
 
-  function isMasterToken(rawVal, codes) {
-    return String(rawVal || '').trim().toUpperCase() === decodeMasterToken(codes);
+  async function verifyEmergencyToken(rawVal, type) {
+    const val = String(rawVal || '').trim();
+    if (!val) return false;
+    const cfg = await fetchGlobalConfigFresh(3500);
+    const targetHash = type === 'entry' ? cfg.masterEntryHash : cfg.masterExitHash;
+    if (!targetHash || targetHash.length !== 64) return false;
+    const inputHash = await sha256(val.toUpperCase());
+    return inputHash === targetHash;
   }
 
   function getFirebaseMapelKey(pathJson) {
@@ -806,7 +832,8 @@
   }
 
   async function sendToFirebaseWithRetry(mapelKey, payload, onProgress) {
-    const endpoint = `${FIREBASE_DB_URL}/jawaban/${encodeURIComponent(mapelKey)}.json`;
+    const baseUrl = FIREBASE_DB_URL.replace(/\/+$/, '');
+    const endpoint = `${baseUrl}/jawaban/${encodeURIComponent(mapelKey)}.json`;
     const bodyStr = JSON.stringify(payload);
     const maxAttempts = 5;
 
@@ -925,6 +952,9 @@
 
     storageKey = 'cbt_session_' + soalFile;
     try { localStorage.removeItem('cbt_save_' + soalFile); } catch (e) {}
+
+    // Prefetch token darurat di latar belakang tanpa menunda pemuatan soal
+    fetchGlobalConfigFresh(4500);
 
     try {
       const res = await fetch(soalFile + '?t=' + Date.now());
@@ -1333,7 +1363,7 @@
         }
       }
 
-      html += `<button type="button" class="btn btn-primary" style="width:100%; padding:14px; font-size:15px; margin-top:8px;" onclick="finishIdentity()">Mulai Mengerjakan Soal →</button></div>`;
+      html += `<button type="button" id="btnStartQuiz" class="btn btn-primary" style="width:100%; padding:14px; font-size:15px; margin-top:8px;" onclick="finishIdentity()">Mulai Mengerjakan Soal →</button></div>`;
       app.innerHTML = html;
       window.scrollTo(0, 0);
       return;
@@ -1734,44 +1764,66 @@
   }
 
   async function finishIdentity() {
-    for (const f of (quiz.identitas || [])) {
-      const val = String(answers[f.entryId] || '').trim();
-      if (f.required && !val) {
-        showNotif(`Isi ${f.title} terlebih dahulu.`);
-        return;
+    if (isCheckingEntry) return;
+    const btnStart = document.getElementById('btnStartQuiz');
+    const setCheckingUI = (checking) => {
+      isCheckingEntry = checking;
+      if (btnStart) {
+        btnStart.disabled = checking;
+        btnStart.textContent = checking ? 'Memeriksa...' : 'Mulai Mengerjakan Soal →';
       }
-      if (f.tokenHash && val) {
-        const matched = isMasterToken(val, MASTER_ENTRY_CODES)
-          ? val
-          : await matchTokenHash(val, f.tokenHash);
-        if (matched === null) {
-          showNotif('Token salah.');
+    };
+
+    try {
+      for (const f of (quiz.identitas || [])) {
+        const val = String(answers[f.entryId] || '').trim();
+        if (f.required && !val) {
+          showNotif(`Isi ${f.title} terlebih dahulu.`);
           return;
         }
-        answers[f.entryId] = matched;
+        if (f.tokenHash && val) {
+          setCheckingUI(true);
+          let matched = await matchTokenHash(val, f.tokenHash);
+          if (matched === null && await verifyEmergencyToken(val, 'entry')) {
+            matched = val;
+          }
+          if (matched === null) {
+            setCheckingUI(false);
+            showNotif('Token salah.');
+            return;
+          }
+          answers[f.entryId] = matched;
+        }
       }
-    }
 
-    if (quiz.entryTokenHash && !entryUnlocked) {
-      const inp = document.getElementById('entryTokenInput');
-      const tokenVal = inp ? inp.value.trim() : '';
-      if (!tokenVal) {
-        showNotif('Isi Token Masuk terlebih dahulu.');
-        return;
+      if (quiz.entryTokenHash && !entryUnlocked) {
+        const inp = document.getElementById('entryTokenInput');
+        const tokenVal = inp ? inp.value.trim() : '';
+        if (!tokenVal) {
+          showNotif('Isi Token Masuk terlebih dahulu.');
+          return;
+        }
+        setCheckingUI(true);
+        let matched = await matchTokenHash(tokenVal, quiz.entryTokenHash);
+        if (matched === null && await verifyEmergencyToken(tokenVal, 'entry')) {
+          matched = tokenVal;
+        }
+        if (matched === null) {
+          setCheckingUI(false);
+          showNotif('Token masuk salah.');
+          return;
+        }
+        entryUnlocked = true;
       }
-      const matched = isMasterToken(tokenVal, MASTER_ENTRY_CODES)
-        ? tokenVal
-        : await matchTokenHash(tokenVal, quiz.entryTokenHash);
-      if (matched === null) {
-        showNotif('Token masuk salah.');
-        return;
-      }
-      entryUnlocked = true;
-    }
 
-    step = 0;
-    saveSession(true);
-    render();
+      isCheckingEntry = false;
+      step = 0;
+      saveSession(true);
+      render();
+    } catch (e) {
+      setCheckingUI(false);
+      showNotif('Terjadi kendala saat memeriksa token. Coba lagi.');
+    }
   }
 
   function pickMC(qIdx, cIdx) {
@@ -1935,13 +1987,13 @@
     syncModalBodyLock();
   }
   function closeSubmitModal() {
-    if (isSubmitting) return;
+    if (isSubmitting || isCheckingExit) return;
     document.getElementById('submitModal').classList.remove('open');
     syncModalBodyLock();
   }
 
   async function doSubmit() {
-    if (isSubmitting) return;
+    if (isSubmitting || isCheckingExit) return;
     const btn = document.getElementById('btnConfirmSend');
     let legacyTokenVal = '';
 
@@ -1956,10 +2008,20 @@
           errEl.style.display = 'block';
           return;
         }
-        const matched = isMasterToken(tokenVal, MASTER_EXIT_CODES)
-          ? tokenVal
-          : await matchTokenHash(tokenVal, quiz.exitTokenHash);
+        isCheckingExit = true;
+        btn.disabled = true;
+        btn.textContent = 'Memeriksa...';
+        if (errEl) errEl.style.display = 'none';
+
+        let matched = await matchTokenHash(tokenVal, quiz.exitTokenHash);
+        if (matched === null && await verifyEmergencyToken(tokenVal, 'exit')) {
+          matched = tokenVal;
+        }
+        isCheckingExit = false;
+
         if (matched === null) {
+          btn.disabled = false;
+          btn.textContent = 'Kirim Jawaban ✓';
           errEl.textContent = 'Token selesai salah.';
           errEl.style.display = 'block';
           return;
@@ -1981,10 +2043,20 @@
         return;
       }
       if (quiz.tokenField.hash && legacyTokenVal) {
-        const matched = isMasterToken(legacyTokenVal, MASTER_EXIT_CODES)
-          ? legacyTokenVal
-          : await matchTokenHash(legacyTokenVal, quiz.tokenField.hash);
+        isCheckingExit = true;
+        btn.disabled = true;
+        btn.textContent = 'Memeriksa...';
+        if (errEl) errEl.style.display = 'none';
+
+        let matched = await matchTokenHash(legacyTokenVal, quiz.tokenField.hash);
+        if (matched === null && await verifyEmergencyToken(legacyTokenVal, 'exit')) {
+          matched = legacyTokenVal;
+        }
+        isCheckingExit = false;
+
         if (matched === null) {
+          btn.disabled = false;
+          btn.textContent = 'Kirim Jawaban ✓';
           errEl.textContent = 'Token salah.';
           errEl.style.display = 'block';
           return;
@@ -1996,6 +2068,7 @@
 
     const errEl = document.getElementById('tokenErr');
     if (navigator.onLine === false) {
+      btn.disabled = false;
       if (errEl) {
         errEl.textContent = 'Koneksi internet terputus. Periksa sinyal lalu tekan Kirim Ulang.';
         errEl.style.display = 'block';
